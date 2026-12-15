@@ -9,9 +9,6 @@ fi
 # make all files in bin/ executable
 chmod +x ./bin/*
 
-# Get CID, secure ID, SKU info from C3
-./bin/get-id-info.py
-
 # Set up environment
 ./bin/env-setup.sh
 
